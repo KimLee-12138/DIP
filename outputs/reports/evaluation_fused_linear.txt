@@ -1,0 +1,21 @@
+Model path: outputs\models\svm_fused_linear.joblib
+Feature: fused
+Test shape: (20000, 33)
+Accuracy: 0.857850
+Precision: 0.865489
+Recall: 0.847400
+F1-score: 0.856349
+
+Confusion matrix:
+[[8683 1317]
+ [1526 8474]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+        REAL       0.85      0.87      0.86     10000
+        FAKE       0.87      0.85      0.86     10000
+
+    accuracy                           0.86     20000
+   macro avg       0.86      0.86      0.86     20000
+weighted avg       0.86      0.86      0.86     20000
